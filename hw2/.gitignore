@@ -1,0 +1,17 @@
+data/
+artifacts/
+checkpoints/
+catboost_info/
+*.gz
+*.zip
+*.tar
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pkl
+*.cbm
+*.joblib
+*.bin
+*.log
